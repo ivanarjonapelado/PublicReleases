@@ -9,6 +9,11 @@ every receipt attached and its SHA-256 fingerprint. In English and Spanish.
 - **Android (10 or newer):** [TicketExpenses-3.9.0.apk](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.9.0/TicketExpenses-3.9.0.apk).
   Open it on the phone and allow installing apps from that source the first time. If you already use TicketExpenses,
   it installs over it and your records stay.
+- **iPhone (iOS 16 or newer):** [TicketExpenses-3.9.0.ipa](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.9.0/TicketExpenses-3.9.0.ipa).
+  Install it from a Mac or Windows PC with [Sideloadly](https://sideloadly.io) and your Apple ID, then turn on
+  Settings › Privacy & Security › Developer Mode and trust your Apple ID in Settings › General › VPN & Device
+  Management. With a free Apple ID the app has to be renewed every 7 days; Sideloadly can do it automatically. To
+  update, install the new .ipa the same way, without deleting the app: your records stay.
 
 [What's new and earlier versions](https://github.com/ivanarjonapelado/PublicReleases/releases?q=ticketexpenses)
 
@@ -29,8 +34,9 @@ every receipt attached and its SHA-256 fingerprint. In English and Spanish.
 ## Updates
 
 **More › Updates** checks for a newer version here, and the app also checks by itself about once a day (this can be
-turned off). "Update now" makes a backup, downloads the new version, checks it against the checksum GitHub publishes
-and opens the phone's installer: confirm "Update". Your records stay.
+turned off). On Android, "Update now" makes a backup, downloads the new version, checks it against the checksum GitHub
+publishes and opens the phone's installer: confirm "Update". On iPhone the app tells you and opens the new .ipa, which
+you install with Sideloadly. Your records stay.
 
 ## Privacy
 
