@@ -1,0 +1,41 @@
+# TicketExpenses · offered by IAP
+
+Receipts and expense reports on your phone. Photograph or scan your receipts, let the app read them, organise them
+by project and produce the expense advance settlement ("Liquidación de fondos a justificar") in PDF and Excel, with
+every receipt attached and its SHA-256 fingerprint. In English and Spanish.
+
+## Download (version 3.9.0)
+
+- **Android (10 or newer):** [TicketExpenses-3.9.0.apk](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.9.0/TicketExpenses-3.9.0.apk).
+  Open it on the phone and allow installing apps from that source the first time. If you already use TicketExpenses,
+  it installs over it and your records stay.
+
+[What's new and earlier versions](https://github.com/ivanarjonapelado/PublicReleases/releases?q=ticketexpenses)
+
+## What it does
+
+- **Receipts:** camera with automatic document scanner, photos from the gallery or PDF invoices (several at once).
+  The text is read on the phone (Google text recognition, no internet needed): shop, date, amount, currency and card.
+- **Projects and funds:** advances, funds received and their disbursement number, refunds and transfers; the balance
+  of each project and, for food/maintenance projects, any excess charged to the member.
+- **Bank statements:** import them and match each charge with its receipt; the bank's euro amount is used for
+  foreign-currency expenses.
+- **Reports:** the settlement form in PDF (table on as few pages as possible, receipts annexed) and in Excel, plus a
+  ZIP with all receipts. Every fixed text of the reports can be changed or removed.
+- **Close a settled project:** its expenses, receipts, income and bank charges are locked so nothing is changed or
+  reused by mistake. Reopen it, with a reason that stays in its history, if you find a mistake.
+- **Backups:** a ZIP with all records and photos, made automatically every week.
+
+## Updates
+
+**More › Updates** checks for a newer version here, and the app also checks by itself about once a day (this can be
+turned off). "Update now" makes a backup, downloads the new version, checks it against the checksum GitHub publishes
+and opens the phone's installer: confirm "Update". Your records stay.
+
+## Privacy
+
+Your records, photos and reports stay on your phone. The app only connects to the internet to look for new versions
+here; it sends none of your data.
+
+---
+Offered by IAP.
