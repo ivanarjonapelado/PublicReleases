@@ -4,13 +4,13 @@ A teleprompter for short speeches read aloud in Spanish, English or French. It l
 where you are, shows the time left, your pace and the projected finish, and when you fall behind it greys out
 the least important sentences ahead (and, optionally, offers an AI rewrite of the rest).
 
-## Download (version 1.17.1)
+## Download (version 1.18.0)
 
-- **Windows:** [Teleprompter.exe](https://github.com/ivanarjonapelado/PublicReleases/releases/download/teleprompter-v1.17.1/Teleprompter.exe)
-  (the program alone) or [Teleprompter-1.17.1.zip](https://github.com/ivanarjonapelado/PublicReleases/releases/download/teleprompter-v1.17.1/Teleprompter-1.17.1.zip)
+- **Windows:** [Teleprompter.exe](https://github.com/ivanarjonapelado/PublicReleases/releases/download/teleprompter-v1.18.0/Teleprompter.exe)
+  (the program alone) or [Teleprompter-1.18.0.zip](https://github.com/ivanarjonapelado/PublicReleases/releases/download/teleprompter-v1.18.0/Teleprompter-1.18.0.zip)
   (program, plain page and guide). Double-click it. Windows may say "Windows protected your PC" because the program
   is not signed with a certificate: click **More info → Run anyway**.
-- **Android (8 or newer, 64-bit):** [Teleprompter-1.17.1.apk](https://github.com/ivanarjonapelado/PublicReleases/releases/download/teleprompter-v1.17.1/Teleprompter-1.17.1.apk).
+- **Android (8 or newer, 64-bit):** [Teleprompter-1.18.0.apk](https://github.com/ivanarjonapelado/PublicReleases/releases/download/teleprompter-v1.18.0/Teleprompter-1.18.0.apk).
   Open it on the phone and allow installing apps from that source the first time.
 
 [What's new and earlier versions](https://github.com/ivanarjonapelado/PublicReleases/releases?q=teleprompter)
