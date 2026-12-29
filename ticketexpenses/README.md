@@ -4,17 +4,17 @@ Receipts and expense reports on your phone. Photograph or scan your receipts, le
 by project and produce the expense advance settlement ("Liquidación de fondos a justificar") in PDF and Excel, with
 every receipt attached and its SHA-256 fingerprint. In English and Spanish.
 
-## Download (version 3.31.0)
+## Download (version 3.32.0)
 
-- **Android (10 or newer):** [TicketExpenses-3.31.0.apk](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.31.0/TicketExpenses-3.31.0.apk).
+- **Android (10 or newer):** [TicketExpenses-3.32.0.apk](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.32.0/TicketExpenses-3.32.0.apk).
   Open it on the phone and allow installing apps from that source the first time. If you already use TicketExpenses,
   it installs over it and your records stay.
-- **iPhone (iOS 16 or newer):** [TicketExpenses-3.31.0.ipa](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.31.0/TicketExpenses-3.31.0.ipa).
+- **iPhone (iOS 16 or newer):** [TicketExpenses-3.32.0.ipa](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.32.0/TicketExpenses-3.32.0.ipa).
   Install it from a Mac or Windows PC with [Sideloadly](https://sideloadly.io) and your Apple ID, then turn on
   Settings › Privacy & Security › Developer Mode and trust your Apple ID in Settings › General › VPN & Device
   Management. With a free Apple ID the app has to be renewed every 7 days; Sideloadly can do it automatically. To
   update, install the new .ipa the same way, without deleting the app: your records stay.
-- **Computer:** [TicketExpenses-3.31.0.html](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.31.0/TicketExpenses-3.31.0.html).
+- **Computer:** [TicketExpenses-3.32.0.html](https://github.com/ivanarjonapelado/PublicReleases/releases/download/ticketexpenses-v3.32.0/TicketExpenses-3.32.0.html).
   The same app in a single file: download it and open it in your browser, no internet needed. Open the backup ZIP of your
   phone in it, edit, and save a small ZIP with the changes to import on the phone.
 
